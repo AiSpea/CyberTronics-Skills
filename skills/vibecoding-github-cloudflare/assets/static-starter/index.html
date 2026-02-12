@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>__APP_TITLE__</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <p class="tag">CyberVibe x Cloudflare</p>
+      <h1>__APP_TITLE__</h1>
+      <p class="subtitle">__APP_SUBTITLE__</p>
+      <p class="runtime">
+        Environment:
+        <strong id="deploy-env">Detecting...</strong>
+      </p>
+      <p class="links">
+        <a href="https://github.com/AiSpea" target="_blank" rel="noreferrer">AiSpea GitHub Space</a>
+      </p>
+    </main>
+
+    <script>
+      const host = window.location.hostname;
+      const labels = host.split(".");
+      const isPages = host.endsWith(".pages.dev");
+      const isPreview = isPages && labels.length > 3;
+      const env = isPreview ? "Preview (dev)" : "Production";
+      document.getElementById("deploy-env").textContent = env;
+    </script>
+  </body>
+</html>

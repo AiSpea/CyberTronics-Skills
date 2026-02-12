@@ -1,0 +1,4 @@
+interface:
+  display_name: "VibeCoding CF Launchpad"
+  short_description: "Bootstrap GitHub and Cloudflare deploy-ready projects"
+  default_prompt: "Use $vibecoding-github-cloudflare to set up a new project with GitHub repo creation, Cloudflare auto deploy, and dev/prod URLs."
